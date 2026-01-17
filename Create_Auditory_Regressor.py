@@ -94,8 +94,8 @@ def sound():
             durations.append(dur)
 
 
-    # Write sound regressor
-    # Format: onset*luminance*sound:duration
+    # Write output file
+   
 
     outfile = path_to_stim_times + f"{args.pronoun}_{args.movie}_visual_sound_regressors.1D"
 
